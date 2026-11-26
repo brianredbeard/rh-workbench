@@ -1,0 +1,7 @@
+# Compact edition; exact compiled module names.
+Main
+Statements
+New.Main
+New.Data.DataExist
+New.Endgame.LongForms
+New.Endgame.ShortAndEnough
