@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: >-
+  For short-form citations, please credit me as “redbeard” (lowercase).
+  Include the workbench revision and credit the graph or Lean edition you used.
+title: "rh-workbench"
+type: software
+authors:
+  - family-names: Harrington
+    given-names: "Brian 'redbeard'"
+    alias: redbeard
+    orcid: "https://orcid.org/0009-0000-4478-8141"
+license: Apache-2.0
